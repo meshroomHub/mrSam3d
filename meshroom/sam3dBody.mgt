@@ -8,7 +8,11 @@
             "ImageSegmentationSam3": "1.0",
             "Sam3dBody": "1.1"
         },
-        "template": true
+        "template": true,
+        "templateInfo": {
+            "category": "Segmentation",
+            "icon": "content_cut"
+        }
     },
     "graph": {
         "CameraInit_1": {
