@@ -20,7 +20,7 @@ class Sam3dObjects(desc.Node):
     """
     This node computes a mesh from a monocular image using the Sam 3D Objects deep model.
     """
-    category = "Mesh Generation"
+    category = "Mesh/Image to 3D"
     
     gpu = desc.Level.EXTREME
 
